@@ -1,0 +1,14 @@
+psycopg[binary]==3.2.*
+python-dotenv==1.*
+sentence-transformers
+pypdf
+openai
+rank-bm25
+fastapi
+uvicorn
+python-multipart
+openpyxl
+pytesseract
+Pillow
+faster-whisper
+ragas

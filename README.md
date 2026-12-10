@@ -180,4 +180,4 @@ The FastAPI backend was packaged as a Docker image and tested locally, then uplo
 | Launch on Amazon ECS | Registered task definition `omnirag-api:1` using AWS Fargate, 1 vCPU, 4 GiB of memory, and container port 8002. Launched one standalone task in the existing `rag-cluster`. | ECS reported the task as **Running**. The test task was then stopped. |
 | Prepare Amazon RDS | Provisioned a private PostgreSQL instance for a possible cloud database connection. | Deleted the instance after the test. The AWS backend was never connected to it. |
 
-This was an ECS container launch test. End-to-end PDF question answering was verified locally. The AWS test did not verify an API response or a frontend connection, and there is no live OmniRAG endpoint from this deployment.
+This was an ECS container launch test. End-to-end PDF question answering was verified locally.
